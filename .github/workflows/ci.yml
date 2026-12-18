@@ -186,6 +186,17 @@ jobs:
           sys.exit(0 if result.wasSuccessful() else 1)
           PYTEST
 
+  shared-account-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Test synthetic shared-account replay
+        working-directory: examples/shared_account_replay
+        run: python -B -m unittest -v test_replay
+
   funding-fixtures:
     runs-on: ubuntu-latest
     steps:
