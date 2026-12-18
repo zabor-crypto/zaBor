@@ -205,6 +205,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Path | Description |
 |------|-------------|
+| [`examples/shared_account_replay/`](examples/shared_account_replay/) | Synthetic ledger for competing scanner reservations, partial fills, fees and funding |
 | [`scripts/killswitch/`](scripts/killswitch/) | **Flagship.** Emergency risk-control engine — PnL attribution, staged closure, portfolio-level Regime Guard. Binance/Bybit/Bitget. 153 tests |
 | [`scripts/hl_microstructure_recorder/`](scripts/hl_microstructure_recorder/) | **Flagship.** Wallet-tagged microstructure recorder + per-counterparty adverse-selection toolkit |
 | [`scripts/funding_arb_research/`](scripts/funding_arb_research/) | **Flagship.** Multi-venue funding-carry research stack — 6 collectors, no-look-ahead engine, REJECT verdict |
